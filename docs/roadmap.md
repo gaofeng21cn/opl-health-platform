@@ -25,7 +25,7 @@ OPL Health Platform 以 OPL Cloud 为确定的技术底座，结合 OPL App、OP
 
 1. 由医院或科室负责人选定一个具体专病科研场景，明确用户、人群、任务和人工负责人。
 2. 新增一份专病试点文档，引用而不复制 Knowledge、Protocol、Tools、Review 与 Deployment 的主题文档。
-3. 明确试点所需的最小资料、规则、工具、输入输出、人工确认点、交付物和退出条件；按 Knowledge 与 Tools 主题把必要/可选知识、连接 capability、原生 provider、正文与凭证 owner 绑定到已有公共入口。
+3. 明确试点所需的最小资料、规则、工具、输入输出、人工确认点、交付物和退出条件；按 [Knowledge 与 Protocol](./health-knowledge-and-protocol.md) 和 [Tools 与 Deployment](./health-tools-and-deployment.md) 主题把必要/可选知识、连接 capability、原生 provider、正文与凭证 owner 绑定到已有公共入口。
 4. 逐项区分可以直接使用的 OPL Cloud 能力和需要由 Health 扩展的医院组织、医疗接入、审查与产品体验，不把目标需求写成已经实现。
 5. 依据当前 Cloud 和实例合同选择适合医院的 Provider、域名、镜像、资源和验收条件，不从旧文档推断可选范围。
 6. 由医疗、信息化和产品负责人审阅责任边界，再决定是否进入实现评估。
