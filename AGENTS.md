@@ -33,10 +33,3 @@
 - 验证全仓文档相对链接、图片路径与 `git diff --check`；文本语义由逐段核对判断，
   不使用关键词、固定标题、快照或文档数量断言证明正确性。
 
-<!-- CODEGRAPH_START -->
-## CodeGraph
-
-- 本仓库使用本地 `.codegraph/` 索引；该目录不得纳入 Git。
-- 定义、调用、影响范围和代码路径等结构检索优先使用 CodeGraph；字面文本检索使用 `rg`。
-- 索引缺失或过期时运行 `codegraph init .` 或 `codegraph sync .`。
-<!-- CODEGRAPH_END -->
