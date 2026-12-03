@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/branding/opl-health-platform-logo.png" alt="OPL Health Platform logo" width="132" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-logo-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-logo.png" />
+    <img src="assets/branding/opl-health-platform-logo.png" alt="OPL Health Platform logo" width="132" />
+  </picture>
 </p>
 
 <p align="center">
