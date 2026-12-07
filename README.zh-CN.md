@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-logo-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-logo.png" />
-    <img src="assets/branding/opl-health-platform-logo.png" alt="OPL Health Platform 标志" width="132" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-logo-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-logo.webp" />
+    <img src="assets/branding/opl-health-platform-logo.webp" alt="OPL Health Platform 标志" width="132" decoding="async" />
   </picture>
 </p>
 
@@ -65,9 +65,9 @@ OPL Cloud 是选定的技术底座；当前可用性须从 Cloud 和部署实例
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-overview-v2-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-overview-v2.png" />
-    <img src="assets/branding/opl-health-platform-overview-v2.png" alt="OPL Health Platform 专病最小可行试点产品愿景" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-overview-v2-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-overview-v2.webp" />
+    <img src="assets/branding/opl-health-platform-overview-v2.webp" alt="OPL Health Platform 专病最小可行试点产品愿景" width="100%" decoding="async" loading="lazy" />
   </picture>
 </p>
 
