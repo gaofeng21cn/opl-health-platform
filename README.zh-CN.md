@@ -64,7 +64,11 @@ OPL Cloud 是选定的技术底座；当前可用性须从 Cloud 和部署实例
 医疗平台尚未进入服务实现和医院部署阶段。本阶段不新增通用云服务、账单系统、资源调度器或独立证据系统，也不把设计文档表述成已经发布、部署或通过医疗验收的产品能力。
 
 <p align="center">
-  <img src="assets/branding/opl-health-platform-overview-v2.png" alt="OPL Health Platform 专病最小可行试点产品愿景" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-overview-v2-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-overview-v2.png" />
+    <img src="assets/branding/opl-health-platform-overview-v2.png" alt="OPL Health Platform 专病最小可行试点产品愿景" width="100%" />
+  </picture>
 </p>
 
 ## 核心能力

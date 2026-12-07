@@ -93,7 +93,11 @@ resource scheduler, or evidence system, and it does not present design
 documents as released, deployed, or medically accepted product capability.
 
 <p align="center">
-  <img src="assets/branding/opl-health-platform-overview-v2.png" alt="OPL Health Platform specialty MVP product vision" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/branding/opl-health-platform-overview-v2-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/branding/opl-health-platform-overview-v2.png" />
+    <img src="assets/branding/opl-health-platform-overview-v2.png" alt="OPL Health Platform specialty MVP product vision" width="100%" />
+  </picture>
 </p>
 
 ## Core Capabilities
