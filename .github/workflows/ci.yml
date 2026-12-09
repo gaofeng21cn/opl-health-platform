@@ -1,0 +1,44 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate JSON contracts and Markdown local assets
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          from pathlib import Path
+
+          root = Path(".")
+          json_files = sorted(root.rglob("*.json"))
+          assert json_files, "Expected JSON contracts in contracts/"
+          for jf in json_files:
+              if ".git" in jf.parts or ".worktrees" in jf.parts:
+                  continue
+              json.loads(jf.read_text(encoding="utf-8"))
+
+          for md_name in ("README.md", "README.zh-CN.md", "AGENTS.md", "SECURITY.md"):
+              p = root / md_name
+              assert p.is_file(), f"Missing required file: {md_name}"
+              txt = p.read_text(encoding="utf-8")
+              for ref in re.findall(r'(?:src|srcset)=["\']([^"\']+)["\']', txt):
+                  rel = ref.strip().split()[0].lstrip("./")
+                  if not rel.startswith(("http://", "https://", "data:")):
+                      assert (root / rel).is_file(), f"Broken asset in {md_name}: {rel}"
+          print(f"Validated {len(json_files)} JSON contracts and root documentation.")
+          PY
